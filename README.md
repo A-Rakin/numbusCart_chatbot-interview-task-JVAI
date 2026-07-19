@@ -267,3 +267,6 @@ GitHub: https://github.com/A-Rakin
 ---
 
 # ⭐ If you found this project useful, consider giving it a star!
+
+<img width="1000" height="518" alt="image" src="https://github.com/user-attachments/assets/3c4935bf-ffb3-4b90-969f-1ebaaf99b7bc" />
+
